@@ -41,7 +41,7 @@ class UserViewModel {
             User(name : "Prasanna", age : 24),
             User(name : "Sai", age : 26),
             User(name: "Gana", age: 25),
-            User(name : "Eswar", age : 27),
+           
             User(name : "Prasanna", age : 24),
             User(name : "Sai", age : 26),
             User(name: "Gana", age: 25)
